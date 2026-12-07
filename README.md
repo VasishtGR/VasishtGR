@@ -47,3 +47,7 @@ I design enterprise and AI-powered products end to end, from research and user f
 ## 🤝 Let's Connect
 
 I'm open to conversations about AI product design, enterprise UX, and creative collaborations. Reach out on [LinkedIn](https://www.linkedin.com/in/vasisht-gr/).
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=VasishtGR&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</div>
