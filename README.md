@@ -4,7 +4,7 @@
 
 I design enterprise and AI-powered products end to end, from research and user flows to production-ready UI. I also build the front end myself with Claude and code, so ideas reach users faster.
 
-🌐 [Portfolio](https://vasishtgr.netlify.app) · 🎨 [Behance](https://behance.net/vasisht_gr) · 💼 [LinkedIn](https://www.linkedin.com/in/vasisht-gr/)
+🌐 [Portfolio](https://vasishtgr.netlify.app) · 🎨 [Behance](https://behance.net/vasisht_gr) | [Dribble](https://dribbble.com/Vasisht_gr)· 💼 [LinkedIn](https://www.linkedin.com/in/vasisht-gr/)
 
 ---
 
